@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.venv-stable/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+.venv
+.venv-stable
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data files (too large for GitHub)
+data/raw/*.csv
+data/raw/**/*.csv
+*.csv
+!data/processed/.gitkeep
+
+# Models (can be large)
+models/*.joblib
+models/*.pkl
+!models/.gitkeep
+
+# Reports
+reports/*.json
+!reports/.gitkeep
+
+# Logs
+*.log
+
+# Node modules (frontend)
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Backend static (built frontend)
+backend/static/
+!backend/static/.gitkeep
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Test files
+test_*.py
+check_data.py
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
